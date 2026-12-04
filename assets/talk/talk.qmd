@@ -1,4 +1,5 @@
 ---
+# SPDX-License-Identifier: MIT. Starter of sci-narrated-talk (https://github.com/ehsanirani/sci-narrated-talk), Copyright (C) 2026 Ehsan Irani. What you make of it is yours.
 pagetitle: "How far does a random walker get?"
 # Voice, pauses and theme (all optional). voice: the speech engine's voice the build speaks and the talk opens with;
 # false: none, slides to present by hand (more voices, or your own reading, are added beside the page later).

@@ -1,6 +1,6 @@
 # sci-narrated-talk: to do
 
-The design is in [README.md § Voices](README.md#voices-the-slides-and-the-voice-as-separate-layers);
+The design is in [docs/internals.md § Voices](docs/internals.md#voices-the-slides-and-the-voice-as-separate-layers);
 the format and the commands in `references/authoring.md`, Voices.
 
 ## Phase 1 (0.5.0): voices as folders beside the slides — done 2026-11-22

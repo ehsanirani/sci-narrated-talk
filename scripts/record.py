@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Ehsan Irani. Part of sci-narrated-talk (https://github.com/ehsanirani/sci-narrated-talk), under the GNU Affero General Public
+# License, version 3 or later (LICENSE). A talk built with it is not covered by that licence: README.md, Licence.
 """Record a narrated talk to a video (the sci-narrated-talk skill): any built talk.html whose player is 0.3.0 or later.
 
     uv run --no-project --with soundfile --with numpy --with pillow python record.py talk.html

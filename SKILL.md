@@ -1,5 +1,6 @@
 ---
 name: sci-narrated-talk
+license: AGPL-3.0-or-later; the player is MPL-2.0 and the starter talk MIT (see README.md, Licence)
 description: Make a scientific talk that tells itself, as an HTML page. A synthetic voice (or the author's own recorded reading of the script) narrates a Quarto + reveal.js deck sentence by sentence while the slide builds, and the viewer can pause, step by sentence or slide, jump through a timeline or an outline, replay the sentence behind any element, zoom, read captions, pick another voice, or present it by hand with none. Slides stay real slides (selectable text, KaTeX equations, inline SVG figures whose parts appear and are pointed at as they are mentioned, embedded clips), everything is built locally from one talk.qmd, and the result opens offline. Use whenever the user asks for a narrated talk, a narrated or self-playing presentation, slides with a voice-over, an interactive or clickable version of a video talk, a talk people can watch on their own, or wants such a talk revised (narration, voice, a slide, the figures), even if they only say "make the talk play by itself". The finished talk can also be recorded to an .mp4. Not for a video made without the interactive page (sci-video-talk), a deck the user presents live without narration (sci-talk) or a written report (sci-report).
 ---
 
@@ -236,5 +237,5 @@ two-voice dialogue; background music.
   steps, `figure()` and `values()`, themes, clips, front-matter settings, the player's keys and
   URL switches, voices (synthetic, an own reading, one file, the `voice.js` format), what is
   cached. Read before writing the first slide.
-- `README.md`: what the pieces are and how they fit; read when something in the player
+- `docs/internals.md`: what the pieces are and how they fit; read when something in the player
   or the build has to change.

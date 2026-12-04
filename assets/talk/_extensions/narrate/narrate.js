@@ -1,3 +1,8 @@
+/* SPDX-License-Identifier: MPL-2.0
+ * Copyright (C) 2026 Ehsan Irani. The player of sci-narrated-talk: https://github.com/ehsanirani/sci-narrated-talk
+ * (there too, under the same licence, the sources of the styles in this page: narrate.css and theme/narrated-talk.scss)
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+ * distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. */
 /* reveal.js plugin of the sci-narrated-talk skill: a talk that tells itself.
  *
  * The narration of a slide is its `.say` blocks, one per sentence, in document order. Whatever follows the n-th block

@@ -49,3 +49,5 @@ uv run --no-project --with soundfile --with numpy --with pillow python record.py
 
 writes `talk.mp4` and `talk.srt` beside the page, with the voice the talk opens with (`--voice=NAME` for another,
 `--from=S --to=S` for a trial stretch).
+
+<!-- SPDX-License-Identifier: MIT. Starter of sci-narrated-talk (https://github.com/ehsanirani/sci-narrated-talk), Copyright (C) 2026 Ehsan Irani. What you make of it is yours. -->

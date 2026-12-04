@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Ehsan Irani. Part of sci-narrated-talk (https://github.com/ehsanirani/sci-narrated-talk), under the GNU Affero General Public
+# License, version 3 or later (LICENSE). A talk built with it is not covered by that licence: README.md, Licence.
 """Build a narrated talk from a Quarto deck (the sci-narrated-talk skill). Run inside the talk's directory:
 
     uv run --no-project --python ">=3.10" --with kokoro-onnx --with soundfile --with pyyaml --with matplotlib python narrate.py [talk.qmd]

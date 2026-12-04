@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT. Starter of sci-narrated-talk (https://github.com/ehsanirani/sci-narrated-talk), Copyright (C) 2026 Ehsan Irani. What you make of it is yours.
 """The talk's numbers and drawings. narrate.py runs this file before it reads the narration.
 
 Numbers the slides or the voice quote go through values(); a drawing goes through figure(), and its parts are named

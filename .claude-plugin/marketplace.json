@@ -12,7 +12,8 @@
       "source": "./",
       "skills": [
         "./"
-      ]
+      ],
+      "license": "AGPL-3.0-or-later AND MPL-2.0 AND MIT"
     }
   ]
 }
